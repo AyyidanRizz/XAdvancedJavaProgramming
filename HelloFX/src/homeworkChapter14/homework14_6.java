@@ -14,13 +14,12 @@ public class homework14_6 extends Application{
         
         int rows = 8;
         int cols = 8;
-        double cellSize = 40; // Ukuran tiap kotak dalam pixel
+        double cellSize = 40;
 
         for (int row = 0; row < rows; row++) {
             for (int col = 0; col < cols; col++) {
                 Rectangle square = new Rectangle(cellSize, cellSize);
                 
-                // Jika (row + col) genap maka putih, jika ganjil maka hitam
                 if ((row + col) % 2 == 0) {
                     square.setFill(Color.WHITE);
                 } else {
