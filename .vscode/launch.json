@@ -1,0 +1,43 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "hellofx.Main",
+            "projectName": "JavaProgramming_d00aefee",
+            "vmArgs": "--module-path \"C:\\Java\\javafx-sdk-27.0.1.1\\lib\" --add-modules javafx.controls,javafx.fxml"
+        },
+        {
+            "type": "java",
+            "name": "DisplayClock",
+            "request": "launch",
+            "mainClass": "hellofx.DisplayClock",
+            "projectName": "JavaProgramming_d00aefee",
+            "vmArgs": "--module-path \"C:\\Java\\javafx-sdk-27.0.1.1\\lib\" --add-modules javafx.controls,javafx.fxml"
+        },
+        {
+            "type": "java",
+            "name": "test",
+            "request": "launch",
+            "mainClass": "Meet12.test",
+            "projectName": "JavaProgramming_d00aefee",
+            "vmArgs": "--module-path \"C:\\Java\\javafx-sdk-27.0.1.1\\lib\" --add-modules javafx.controls,javafx.fxml"
+        },
+        {
+            "type": "java",
+            "name": "LambdaHandlerDemo",
+            "request": "launch",
+            "mainClass": "Meet13.LambdaHandlerDemo",
+            "projectName": "JavaProgramming_d00aefee",
+            "vmArgs": "--module-path \"C:\\Java\\javafx-sdk-27.0.1.1\\lib\" --add-modules javafx.controls,javafx.fxml"
+        },
+        {
+            "type": "java",
+            "name": "JavaFX (Active File)",
+            "request": "launch",
+            "vmArgs": "--module-path \"C:\\Java\\javafx-sdk-27.0.1.1\\lib\" --add-modules javafx.controls,javafx.fxml"
+        }
+    ]
+}
